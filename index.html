@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clock by Prasad</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-bg">
+    <div class="profile-section">
+        <img src="prasad-profile.jpg" alt="Profile" class="profile-img">
+        <div>
+            <div class="app-title">Clock by Prasad</div>
+            <div class="app-subtitle">The cleanest way to rise and shine <span>🌺</span></div>
+        </div>
+    </div>
+    <div class="clock-large" id="clock">00:00:00 am</div>
+    <div class="alarm-card">
+        <label for="alarmTitle">Alarm Title</label>
+        <input type="text" id="alarmTitle" placeholder="e.g., Wake Up Call">
+        <label for="alarmTime">Select Time</label>
+        <input type="time" id="alarmTime">
+        <label for="alarmSound">Choose Alarm Sound (optional)</label>
+        <input type="file" id="alarmSoundFile" accept="audio/*">
+        <div class="button-row">
+            <button id="setAlarmBtn">Set Alarm</button>
+            <button id="clearAlarmBtn">Stop Alarm</button>
+        </div>
+        <button id="testSoundBtn" class="test-sound-btn">🔊 Test Sound</button>
+        <div id="alarmStatus"></div>
+    </div>
+    <audio id="alarmSound" src="https://www.soundjay.com/misc/sounds/bell-ringing-05.mp3" preload="auto"></audio>
+    <script src="script.js"></script>
+</body>
+</html> 

@@ -1,0 +1,125 @@
+body.dark-bg {
+    background: #0a1833;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.profile-section {
+    display: flex;
+    align-items: center;
+    margin-top: 2rem;
+    margin-bottom: 1.5rem;
+    gap: 1rem;
+}
+
+.profile-img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: 3px solid #1e90ff;
+    box-shadow: 0 2px 8px rgba(30,144,255,0.2);
+}
+
+.app-title {
+    color: #4fc3f7;
+    font-size: 1.3rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.app-subtitle {
+    color: #b0bec5;
+    font-size: 1rem;
+    margin-top: 0.2rem;
+}
+
+.clock-large {
+    color: #fff;
+    font-size: 2.5rem;
+    font-weight: 600;
+    letter-spacing: 2px;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.alarm-card {
+    background: #162447;
+    border-radius: 18px;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.18);
+    padding: 2rem 2.5rem 1.5rem 2.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    min-width: 320px;
+    max-width: 95vw;
+    margin-bottom: 2rem;
+}
+
+.alarm-card label {
+    color: #b0bec5;
+    font-size: 1rem;
+    margin-top: 1rem;
+    margin-bottom: 0.3rem;
+    text-align: left;
+}
+
+.alarm-card input[type="text"],
+.alarm-card input[type="time"] {
+    padding: 0.6rem 1rem;
+    font-size: 1rem;
+    border: none;
+    border-radius: 8px;
+    margin-bottom: 0.5rem;
+    background: #22335e;
+    color: #fff;
+    outline: none;
+}
+
+.alarm-card input[type="file"] {
+    margin-bottom: 1rem;
+    color: #b0bec5;
+}
+
+.button-row {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+button {
+    padding: 0.6rem 1.5rem;
+    font-size: 1rem;
+    border: none;
+    border-radius: 8px;
+    background: #1e90ff;
+    color: #fff;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+button:hover {
+    background: #1565c0;
+}
+
+.test-sound-btn {
+    background: #263859;
+    color: #4fc3f7;
+    border: 1px solid #4fc3f7;
+    margin-bottom: 1rem;
+    font-size: 1rem;
+    padding: 0.5rem 1.2rem;
+}
+
+#alarmStatus {
+    margin-top: 0.7rem;
+    color: #ffb74d;
+    font-weight: bold;
+    min-height: 1.2em;
+    text-align: center;
+} 
